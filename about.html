@@ -10,8 +10,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="About Lyara Merim — Virtual Model, Actress, Singer &amp; Brand">
 <meta property="og:description" content="Beauty that thinks. Strength that feels. Sweetness that leads. Created by Paulo Tomson and produced by Tomson Produções.">
-<meta property="og:url" content="https://lyaramerim.com/about.html">
-<meta property="og:image" content="https://lyaramerim.com/assets/about/lyara-merim-lyaragram-modelo-virtual-model-tomson-studio-06.webp">
+<meta property="og:url" content="https://lyaramerim.art.br/about.html">
+<meta property="og:image" content="https://lyaramerim.art.br/assets/about/lyara-merim-lyaragram-modelo-virtual-model-tomson-studio-06.webp">
 
 <!-- Structured Data Schema.org (JSON-LD) for Search Engines & AI -->
 <script type="application/ld+json">
@@ -19,15 +19,15 @@
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "About Lyara Merim Martinez",
-  "url": "https://lyaramerim.com/about.html",
+  "url": "https://lyaramerim.art.br/about.html",
   "mainEntity": {
     "@type": "Person",
     "name": "Lyara Merim Martinez",
     "alternateName": "Lyara Merim",
     "jobTitle": "Virtual Model, Actress, Singer & Philosopher",
     "description": "Brazilian virtual model, actress, singer, philosopher, and digital brand created in 2025 by artist and illustrator Paulo Tomson, with exclusive artistic, audiovisual, and musical production by Tomson Produções.",
-    "url": "https://lyaramerim.com/",
-    "image": "https://lyaramerim.com/assets/about/lyara-merim-lyaragram-modelo-virtual-model-tomson-studio-06.webp",
+    "url": "https://lyaramerim.art.br/",
+    "image": "https://lyaramerim.art.br/assets/about/lyara-merim-lyaragram-modelo-virtual-model-tomson-studio-06.webp",
     "creator": {
       "@type": "Person",
       "name": "Paulo Tomson",
@@ -178,7 +178,7 @@
     order:-1;
   }
 
-  /* Padronização rígida 4:3 em todas as resoluções */
+  /* Padronização 4:3 em todas as resoluções */
   .media-box{
     width:100%;
     aspect-ratio:4 / 3;
@@ -338,11 +338,6 @@
   }
 
   /* ============ LEAF CURSOR (DESKTOP ONLY) ============ */
-  @media (hover:hover) and (pointer:fine){
-    body{cursor:none;}
-    a,button{cursor:none;}
-    #leafCursor{display:block;}
-  }
   #leafCursor{
     position:fixed;
     left:0; top:0;
@@ -351,6 +346,10 @@
     z-index:9999;
     transform-origin:51% 99%;
     display:none;
+  }
+  @media (hover:hover) and (pointer:fine){
+    html,body,a,button{cursor:none !important;}
+    #leafCursor{display:block !important;}
   }
   #leafCursor img{width:100%;display:block;}
   .dust{
@@ -361,7 +360,7 @@
     z-index:9998;
   }
 
-  /* ============ MOBILE PORTRAIT (HARMONIOUS 4:3 LAYOUT) ============ */
+  /* ============ MOBILE PORTRAIT ============ */
   @media (max-width:860px){
     .atop{height:56px; padding:0 14px;}
     .atop-center{gap:8px;}
@@ -380,7 +379,6 @@
       gap:22px;
       padding:30px 0;
     }
-    /* No celular em pé, a foto 4:3 aparece primeiro e o texto logo abaixo */
     .story-block .media-box,
     .story-block.reverse .media-box{
       order:-1;
