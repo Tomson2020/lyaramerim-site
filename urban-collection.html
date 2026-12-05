@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Urban Collection — Lyara Merim Martinez | Tomson Produções</title>
+<meta name="description" content="Urban Collection editorial by Lyara Merim Martinez, Brazilian virtual model created by Paulo Tomson and exclusively managed by Tomson Produções. Street style and urban fashion in 14 exclusive shots.">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Urban Collection — Lyara Merim | Official Portfolio">
+<meta property="og:description" content="Urban fashion and street style editorial by virtual model Lyara Merim Martinez, created by Paulo Tomson (Tomson Produções).">
+<meta property="og:url" content="https://lyaramerim.com/urban-collection.html">
+<meta property="og:image" content="https://lyaramerim.com/assets/portfolio/lyara-merim-urban-collection-moda-urbana-portfolio.webp">
+
+<!-- Structured Data Schema.org (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ImageGallery",
+  "name": "Lyara Merim — Urban Collection (Street Style & Urban Fashion Editorial)",
+  "description": "Interactive street style and urban fashion editorial lookbook featuring Brazilian virtual model Lyara Merim Martinez, created by Paulo Tomson and exclusively managed by Tomson Produções.",
+  "url": "https://lyaramerim.com/urban-collection.html",
+  "about": {
+    "@type": "Person",
+    "name": "Lyara Merim Martinez",
+    "alternateName": "Lyara Merim",
+    "description": "Brazilian virtual model and digital influencer created by Paulo Tomson and managed by Tomson Produções."
+  },
+  "creator": {
+    "@type": "Person",
+    "name": "Paulo Tomson",
+    "url": "https://www.paulotomsonarts.com/"
+  },
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "Tomson Produções",
+    "url": "https://www.paulotomsonarts.com/"
+  },
+  "copyrightYear": "2026"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@300;400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --terracota:#C86B3C;
+    --oliva:#556B2F;
+    --oliva-dark:#3B4A20;
+    --bege:#E6D8C3;
+    --champagne:#E9C9C6;
+    --white:#ffffff;
+    --ink:#1a1a1a;
+    --bg-dark:#12100d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:var(--bg-dark);
+    font-family:'Outfit',sans-serif;
+    color:var(--white);
+    overscroll-behavior:none;
+    touch-action:none;
+  }
+
+  /* ============ EDITORIAL HEADER ============ */
+  .utop{
+    position:fixed;
+    top:0; left:0; right:0;
+    height:62px;
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    align-items:center;
+    padding:0 24px;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(200,107,60,.16);
+    z-index:100;
+  }
+  .utop-link{
+    font-family:'Oswald',sans-serif;
+    font-weight:500;
+    font-size:clamp(11px,1.2vw,14px);
+    letter-spacing:2.5px;
+    color:var(--terracota);
+    text-decoration:none;
+    text-transform:uppercase;
+    white-space:nowrap;
+    transition:opacity .2s ease;
+  }
+  .utop-link:hover{opacity:.65;}
+  .utop-back{justify-self:start;}
+  .utop-home{justify-self:end;}
+
+  .utop-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+  }
+  .utop-center img{width:24px;height:auto;flex-shrink:0;margin-top:3px;}
+  .utop-center img.flip{transform:scaleX(-1);}
+  .utop-center h1{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:clamp(16px,2.4vw,26px);
+    letter-spacing:6px;
+    color:var(--terracota);
+    text-transform:uppercase;
+    white-space:nowrap;
+  }
+
+  /* ============ ROTATE HINT (MOBILE PORTRAIT ONLY) ============ */
+  .rotate-hint{
+    display:none;
+    position:fixed;
+    top:64px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:95;
+    align-items:center;
+    gap:9px;
+    padding:7px 12px 7px 14px;
+    border-radius:999px;
+    background:rgba(18,16,13,.68);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border:1px solid rgba(230,216,195,.32);
+    color:var(--bege);
+    font-size:11.5px;
+    letter-spacing:.3px;
+    white-space:nowrap;
+    box-shadow:0 6px 20px rgba(0,0,0,.35);
+    animation:fadeHintIn .6s ease forwards;
+  }
+  .rotate-hint.hidden{display:none !important;}
+  @keyframes fadeHintIn{
+    from{opacity:0; transform:translate(-50%,-8px);}
+    to{opacity:1; transform:translate(-50%,0);}
+  }
+  .rotate-icon{
+    width:15px;
+    height:15px;
+    flex-shrink:0;
+    color:var(--terracota);
+    animation:wigglePhone 2.4s ease-in-out infinite;
+  }
+  @keyframes wigglePhone{
+    0%,100%{transform:rotate(0deg);}
+    30%{transform:rotate(-90deg);}
+    65%{transform:rotate(-90deg);}
+  }
+  .rotate-close{
+    background:transparent;
+    border:none;
+    color:rgba(230,216,195,.75);
+    font-size:15px;
+    line-height:1;
+    padding:2px 4px;
+    cursor:pointer;
+  }
+
+  /* ============ MAGAZINE STAGE (3D FLIPBOOK) ============ */
+  .book-viewport{
+    position:fixed;
+    top:62px;
+    left:0; right:0; bottom:0;
+    background:var(--bg-dark);
+    perspective:2400px;
+    perspective-origin:50% 50%;
+    overflow:hidden;
+    cursor:none;
+  }
+  @media (hover:none){
+    .book-viewport{cursor:auto;}
+  }
+
+  .book-stage{
+    position:relative;
+    width:100%;
+    height:100%;
+    transform-style:preserve-3d;
+  }
+
+  .page{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:var(--bg-dark);
+    transform-origin:left center;
+    backface-visibility:hidden;
+    will-change:transform, opacity;
+    opacity:0;
+    pointer-events:none;
+    z-index:1;
+  }
+  .page.is-current{
+    opacity:1;
+    pointer-events:auto;
+    z-index:3;
+    transform:rotateY(0deg);
+  }
+  .page.is-under{
+    opacity:1;
+    z-index:2;
+    transform:rotateY(0deg) scale(1.018);
+    transition:transform .85s cubic-bezier(.22,1,.36,1);
+  }
+  .page.is-under.settle{
+    transform:rotateY(0deg) scale(1);
+  }
+
+  .page.turning-next{
+    opacity:1;
+    z-index:5;
+    transform:rotateY(0deg);
+    animation:turnNext .88s cubic-bezier(.64,.04,.35,1) forwards;
+  }
+  @keyframes turnNext{
+    0%{transform:rotateY(0deg); box-shadow:0 0 0 rgba(0,0,0,0);}
+    30%{box-shadow:24px 0 60px rgba(0,0,0,.65);}
+    85%{opacity:1;}
+    100%{transform:rotateY(-102deg); opacity:0; box-shadow:40px 0 80px rgba(0,0,0,.8);}
+  }
+
+  .page.turning-prev{
+    opacity:1;
+    z-index:5;
+    animation:turnPrev .82s cubic-bezier(.25,.8,.25,1) forwards;
+  }
+  @keyframes turnPrev{
+    0%{transform:rotateY(-102deg); opacity:.35; box-shadow:36px 0 70px rgba(0,0,0,.75);}
+    20%{opacity:1;}
+    100%{transform:rotateY(0deg); opacity:1; box-shadow:0 0 0 rgba(0,0,0,0);}
+  }
+
+  .page-shade{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    z-index:6;
+    background:linear-gradient(90deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 76%, rgba(0,0,0,.32) 100%);
+    opacity:0;
+    transition:opacity .35s ease;
+  }
+  .page.turning-next .page-shade,
+  .page.turning-prev .page-shade,
+  .page.is-peeking .page-shade{
+    opacity:1;
+  }
+
+  .page.is-peeking{
+    animation:pagePeek 1.55s cubic-bezier(.45,.05,.35,1) forwards;
+  }
+  @keyframes pagePeek{
+    0%{transform:rotateY(0deg) translateX(0);}
+    38%{transform:rotateY(-19deg) translateX(-3%); box-shadow:22px 0 46px rgba(0,0,0,.65);}
+    58%{transform:rotateY(-16deg) translateX(-2.2%); box-shadow:18px 0 38px rgba(0,0,0,.55);}
+    100%{transform:rotateY(0deg) translateX(0); box-shadow:0 0 0 rgba(0,0,0,0);}
+  }
+
+  .page img.photo{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:left center;
+    display:block;
+    user-select:none;
+    -webkit-user-drag:none;
+    transform-origin:center center;
+    will-change:transform;
+  }
+  .page img.photo.zoom-smooth{
+    transition:transform .26s cubic-bezier(.22,1,.36,1);
+  }
+
+  .page::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg, rgba(12,10,7,.36) 0%, rgba(12,10,7,0) 20%);
+    pointer-events:none;
+    z-index:2;
+    transition:opacity .25s ease;
+  }
+  .page.is-zoomed::after,
+  .page.is-zoomed .brand-rail{
+    opacity:0;
+  }
+
+  /* ============ LEFT BRAND RAIL (SIGNATURE + LEAF + TITLE) ============ */
+  .brand-rail{
+    position:absolute;
+    left:0;
+    top:0;
+    bottom:0;
+    width:21%;
+    z-index:4;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:28px 18px 92px;
+    pointer-events:none;
+    transition:opacity .25s ease;
+  }
+  .rail-sig{
+    width:min(82%, 230px);
+    height:auto;
+    display:block;
+    margin-bottom:34px;
+    user-select:none;
+  }
+  .rail-leaf{
+    width:clamp(40px, 3.6vw, 54px);
+    height:auto;
+    display:block;
+    filter:drop-shadow(0 6px 14px rgba(0,0,0,.32));
+    margin-bottom:44px;
+    user-select:none;
+  }
+  .rail-caption{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    max-width:94%;
+    text-shadow:0 2px 10px rgba(0,0,0,.45);
+  }
+  .rail-caption .num{
+    font-family:'Oswald',sans-serif;
+    font-weight:400;
+    font-size:12px;
+    letter-spacing:3.5px;
+    color:var(--bege);
+    opacity:.92;
+  }
+  .rail-caption .label{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-weight:500;
+    font-size:clamp(16px, 1.45vw, 22px);
+    line-height:1.3;
+    color:rgba(255,255,255,.96);
+    letter-spacing:.4px;
+  }
+
+  /* ============ CLOSING PAGE (END OF EDITORIAL) ============ */
+  .end-page{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:32px 24px 96px;
+    background:radial-gradient(circle at 50% 35%, #282119 0%, #12100d 72%);
+  }
+  .end-page::after{display:none;}
+  .end-leaf{width:34px; margin-bottom:18px; opacity:.9;}
+  .end-kicker{
+    font-family:'Oswald',sans-serif;
+    font-weight:300;
+    font-size:12px;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    color:var(--terracota);
+    margin-bottom:10px;
+  }
+  .end-title{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:clamp(30px,4.5vw,52px);
+    letter-spacing:4px;
+    color:var(--bege);
+    text-transform:uppercase;
+  }
+  .end-sub{
+    font-family:'Cormorant Garamond',serif;
+    font-style:italic;
+    font-size:clamp(17px,2vw,22px);
+    color:rgba(230,216,195,.82);
+    max-width:520px;
+    margin:12px auto 30px;
+    line-height:1.5;
+  }
+  .end-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    max-width:720px;
+  }
+  .end-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:12px 22px;
+    border-radius:999px;
+    font-family:'Oswald',sans-serif;
+    font-size:13px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    text-decoration:none;
+    cursor:pointer;
+    transition:transform .2s ease, background .25s ease, border-color .25s ease;
+  }
+  .end-btn.primary{
+    background:var(--terracota);
+    color:var(--white);
+    border:1px solid var(--terracota);
+  }
+  .end-btn.primary:hover{background:#b45c30; transform:translateY(-2px);}
+  .end-btn.ghost{
+    background:rgba(255,255,255,.08);
+    color:var(--bege);
+    border:1px solid rgba(230,216,195,.35);
+    backdrop-filter:blur(8px);
+  }
+  .end-btn.ghost:hover{background:rgba(255,255,255,.16); transform:translateY(-2px);}
+  .end-credit{
+    margin-top:34px;
+    font-size:11px;
+    letter-spacing:.6px;
+    color:rgba(230,216,195,.6);
+    line-height:1.6;
+    max-width:560px;
+  }
+
+  /* ============ CONTROLS BAR (GLASSMORPHISM) ============ */
+  .controls-bar{
+    position:fixed;
+    left:50%;
+    bottom:18px;
+    transform:translateX(-50%);
+    z-index:90;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:8px 14px;
+    border-radius:999px;
+    background:rgba(20,18,15,.42);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.22);
+    box-shadow:0 10px 28px rgba(0,0,0,.35);
+  }
+  .nav-btn{
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.28);
+    color:var(--white);
+    font-family:'Oswald',sans-serif;
+    font-size:12px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    padding:7px 14px;
+    border-radius:999px;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    transition:background .2s ease, opacity .2s ease, transform .2s ease;
+  }
+  .nav-btn:hover:not(:disabled){
+    background:rgba(200,107,60,.82);
+    border-color:rgba(200,107,60,.95);
+    transform:translateY(-1px);
+  }
+  .nav-btn:disabled{
+    opacity:.32;
+    cursor:default;
+  }
+
+  .counter-wrap{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    min-width:92px;
+    gap:5px;
+  }
+  .counter-text{
+    font-family:'Oswald',sans-serif;
+    font-size:13px;
+    letter-spacing:3px;
+    color:var(--bege);
+  }
+  .progress-track{
+    width:88px;
+    height:2px;
+    background:rgba(255,255,255,.24);
+    border-radius:2px;
+    overflow:hidden;
+  }
+  .progress-fill{
+    height:100%;
+    width:0%;
+    background:var(--terracota);
+    transition:width .45s ease;
+  }
+
+  /* ============ LEAF CURSOR (DESKTOP ONLY) ============ */
+  #leafCursor{
+    position:fixed;
+    left:0; top:0;
+    width:34px;
+    pointer-events:none;
+    z-index:9999;
+    transform-origin:51% 99%;
+    display:none;
+  }
+  @media (hover:hover) and (pointer:fine){
+    #leafCursor{display:block;}
+  }
+  #leafCursor img{width:100%;display:block;}
+  .dust{
+    position:fixed;
+    border-radius:50%;
+    background:var(--oliva-dark);
+    pointer-events:none;
+    z-index:9998;
+  }
+
+  /* ============ MOBILE PORTRAIT ============ */
+  @media (max-width:760px) and (orientation:portrait){
+    .utop{height:54px; padding:0 12px;}
+    .book-viewport{top:54px;}
+    .utop-center{gap:8px;}
+    .utop-center img{width:18px;}
+    .utop-center h1{font-size:14px; letter-spacing:3px;}
+    .utop-link{font-size:11px; letter-spacing:1.5px;}
+
+    .rotate-hint{display:flex;}
+
+    .page img.photo{
+      object-position:var(--pos-mobile, 60% 20%);
+    }
+    .page::after{
+      background:linear-gradient(0deg, rgba(12,10,7,.72) 0%, rgba(12,10,7,0) 34%);
+    }
+
+    .brand-rail{
+      top:auto;
+      left:0;
+      width:100%;
+      padding:0 18px 78px;
+      justify-content:flex-end;
+    }
+    .rail-sig{
+      width:118px;
+      margin-bottom:6px;
+    }
+    .rail-leaf{
+      display:none;
+    }
+    .rail-caption{
+      flex-direction:row;
+      gap:8px;
+      align-items:baseline;
+    }
+    .rail-caption .label{font-size:16px;}
+
+    .controls-bar{
+      bottom:14px;
+      gap:8px;
+      padding:6px 10px;
+      width:calc(100% - 28px);
+      max-width:360px;
+      justify-content:space-between;
+    }
+    .nav-btn{padding:7px 11px; font-size:11px; letter-spacing:1.8px;}
+    .counter-wrap{min-width:74px;}
+    .progress-track{width:68px;}
+  }
+
+  /* ============ MOBILE LANDSCAPE (FULL PHOTO + BRAND RAIL) ============ */
+  @media (orientation:landscape) and (max-height:520px){
+    .utop{height:44px; padding:0 16px;}
+    .book-viewport{top:44px;}
+    .utop-center img{width:18px;}
+    .utop-center h1{font-size:15px; letter-spacing:4px;}
+    .utop-link{font-size:11px; letter-spacing:2px;}
+
+    .rotate-hint{display:none !important;}
+
+    .page img.photo{
+      object-fit:cover;
+      object-position:left center;
+    }
+
+    .brand-rail{
+      width:21%;
+      padding:12px 10px 54px;
+    }
+    .rail-sig{width:80%; margin-bottom:14px;}
+    .rail-leaf{width:28px; margin-bottom:16px;}
+    .rail-caption .num{font-size:10px;}
+    .rail-caption .label{font-size:13px;}
+
+    .controls-bar{
+      bottom:10px;
+      padding:5px 10px;
+      gap:10px;
+    }
+    .nav-btn{padding:5px 10px; font-size:10.5px;}
+    .counter-text{font-size:11px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="utop">
+  <a class="utop-link utop-back" href="portfolio.html">← Portfolio</a>
+  <div class="utop-center">
+    <img src="assets/portfolio/lyara-folha-terracota.png" alt="">
+    <h1>Urban Collection</h1>
+    <img class="flip" src="assets/portfolio/lyara-folha-terracota.png" alt="">
+  </div>
+  <a class="utop-link utop-home" href="index.html">Home</a>
+</header>
+
+<!-- Mobile portrait rotate hint -->
+<div class="rotate-hint" id="rotateHint" role="status" aria-live="polite">
+  <svg class="rotate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="7" y="2" width="10" height="20" rx="2" ry="2"></rect>
+    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+  </svg>
+  <span>Rotate your phone to view the full photo</span>
+  <button class="rotate-close" id="closeRotateHint" type="button" aria-label="Close notice">×</button>
+</div>
+
+<main class="book-viewport" id="bookViewport" aria-label="Lyara Merim Urban Collection Editorial Lookbook">
+  <div class="book-stage" id="bookStage"></div>
+
+  <div class="controls-bar" role="navigation" aria-label="Lookbook navigation">
+    <button class="nav-btn" id="btnPrev" type="button" aria-label="Previous photo">← Back</button>
+    <div class="counter-wrap">
+      <span class="counter-text" id="counterText">01 / 14</span>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+    <button class="nav-btn" id="btnNext" type="button" aria-label="Next photo">Next →</button>
+  </div>
+</main>
+
+<div id="leafCursor"><img src="assets/icons/lyara-cursor-folha-oliva.png" alt=""></div>
+
+<script>
+/* =========================================================
+   1) 14 EDITORIAL PHOTOS (.webp) — folder: assets/urban/
+      Exact numerical order (01 to 14) with calibrated
+      mobile portrait focal points per image
+   ========================================================= */
+const slidesData = [
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-01.webp',
+    alt: 'Lyara Merim sitting on a historic stone ledge wearing a terracotta vest, sand blazer, and brown trousers, created by Paulo Tomson (Tomson Produções).',
+    title: 'Old Town — Warm Terracotta',
+    posMobile: '83% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-02.webp',
+    alt: 'Lyara Merim in Santa Teresa wearing a black corset top and olive cargo pants with the yellow tram behind her, by Paulo Tomson (Tomson Produções).',
+    title: 'Santa Teresa — Olive Pulse',
+    posMobile: '47% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-03.webp',
+    alt: 'Lyara Merim leaning against a minimalist concrete wall in a tailored sand-beige suit, created by Paulo Tomson (Tomson Produções).',
+    title: 'Brutalist Chic — Sand Tailoring',
+    posMobile: '67% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-04.webp',
+    alt: 'Lyara Merim walking on a cobblestone street wearing a cropped denim jacket and distressed jeans, virtual model by Paulo Tomson.',
+    title: 'Downtown Breeze — Petrol Denim',
+    posMobile: '65% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-05.webp',
+    alt: 'Lyara Merim in front of the MAC Niterói museum wearing a floral kimono, white top, and olive trousers, by Paulo Tomson (Tomson Produções).',
+    title: 'MAC Niterói — Olive Horizon',
+    posMobile: '64% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-06.webp',
+    alt: 'Lyara Merim walking down a palm-lined Rio avenue in a crisp white linen shirt and beige trousers, created by Paulo Tomson.',
+    title: 'Golden Avenue — Sunlit Linen',
+    posMobile: '65% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-07.webp',
+    alt: 'Lyara Merim on a rainy European street wearing a camel trench coat, black turtleneck, gloves, and eyeglasses, by Paulo Tomson (Tomson Produções).',
+    title: 'Rainy Boulevard — Camel Trench',
+    posMobile: '50% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-08.webp',
+    alt: 'Lyara Merim seated on modern concrete steps wearing a sage green bomber jacket, cargo pants, and silver sunglasses, by Paulo Tomson.',
+    title: 'Modern Steps — Sage Elegance',
+    posMobile: '70% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-09.webp',
+    alt: 'Lyara Merim leaning against a vibrant graffiti wall in a charcoal denim jacket, crimson top, and leather pants, created by Paulo Tomson.',
+    title: 'Street Murals — Crimson Edge',
+    posMobile: '83% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-10.webp',
+    alt: 'Lyara Merim at night by historic wooden doors wearing an all-black tailored evening suit, by Paulo Tomson (Tomson Produções).',
+    title: 'Evening Classic — Noir Tailoring',
+    posMobile: '65% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-11.webp',
+    alt: 'Lyara Merim walking on a tree-lined Rio sidewalk wearing a black leather moto jacket and olive satin top, virtual model by Paulo Tomson.',
+    title: 'City Canopy — Forest Leather',
+    posMobile: '69% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-12.webp',
+    alt: 'Lyara Merim in front of Arcos da Lapa wearing a bohemian patterned halter top and cream tiered maxi skirt, by Paulo Tomson (Tomson Produções).',
+    title: 'Arcos da Lapa — Boho Vermilion',
+    posMobile: '40% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-13.webp',
+    alt: 'Lyara Merim posing on the colorful Escadaria Selarón wearing a burnt-orange flared jumpsuit, created by Paulo Tomson.',
+    title: 'Selarón Steps — Scarlet Bold',
+    posMobile: '35% 20%'
+  },
+  {
+    src: 'assets/urban/lyara-merim-moda-urbana-ensaio-urban-fashion-paulo-tomson-studio-producoes-14.webp',
+    alt: 'Lyara Merim walking through a sunlit urban alley wearing a teal ruffled top and wide cargo jeans, by Paulo Tomson (Tomson Produções).',
+    title: 'Concrete Alley — Midnight Navy',
+    posMobile: '64% 20%'
+  }
+];
+
+const TOTAL_PHOTOS = slidesData.length;
+const TOTAL_PAGES = TOTAL_PHOTOS + 1;
+
+const stage = document.getElementById('bookStage');
+const btnPrev = document.getElementById('btnPrev');
+const btnNext = document.getElementById('btnNext');
+const counterText = document.getElementById('counterText');
+const progressFill = document.getElementById('progressFill');
+const viewport = document.getElementById('bookViewport');
+const rotateHint = document.getElementById('rotateHint');
+const closeRotateHint = document.getElementById('closeRotateHint');
+
+closeRotateHint.addEventListener('click', () => {
+  rotateHint.classList.add('hidden');
+});
+
+const pageEls = [];
+
+slidesData.forEach((item, i) => {
+  const sec = document.createElement('section');
+  sec.className = 'page' + (i === 0 ? ' is-current' : '');
+  sec.setAttribute('aria-label', `Photo ${i + 1} of ${TOTAL_PHOTOS}: ${item.title}`);
+
+  const img = document.createElement('img');
+  img.className = 'photo';
+  img.src = encodeURI(item.src);
+  img.alt = item.alt;
+  img.loading = i < 2 ? 'eager' : 'lazy';
+  img.decoding = 'async';
+  img.style.setProperty('--pos-mobile', item.posMobile);
+
+  sec.appendChild(img);
+
+  /* Left brand rail across all 14 photos */
+  const rail = document.createElement('div');
+  rail.className = 'brand-rail';
+  rail.innerHTML = `
+    <img class="rail-sig" src="${encodeURI('assets/logos/Assinatura com Brilho.webp')}" alt="Lyara Merim Signature">
+    <img class="rail-leaf" src="${encodeURI('assets/logos/Folha Logo.webp')}" alt="">
+    <div class="rail-caption">
+      <span class="num">${String(i + 1).padStart(2, '0')}</span>
+      <span class="label">${item.title}</span>
+    </div>
+  `;
+  sec.appendChild(rail);
+
+  const shade = document.createElement('div');
+  shade.className = 'page-shade';
+  sec.appendChild(shade);
+
+  stage.appendChild(sec);
+  pageEls.push(sec);
+});
+
+const endPage = document.createElement('section');
+endPage.className = 'page end-page';
+endPage.setAttribute('aria-label', 'End of Urban Collection editorial');
+endPage.innerHTML = `
+  <img class="end-leaf" src="assets/portfolio/lyara-folha-terracota.png" alt="">
+  <div class="end-kicker">End of Editorial</div>
+  <h2 class="end-title">Urban Collection</h2>
+  <p class="end-sub">Explore Lyara Merim’s other collections, book her for a campaign, or revisit this editorial from the start.</p>
+  <div class="end-actions">
+    <a class="end-btn primary" href="contact.html">Book / Contact →</a>
+    <a class="end-btn ghost" href="portfolio.html">← Official Portfolio</a>
+    <a class="end-btn ghost" href="index.html">Home</a>
+    <button class="end-btn ghost" id="btnRestart" type="button">↺ Restart Editorial</button>
+  </div>
+  <p class="end-credit">
+    Lyara Merim is a virtual model created by Paulo Tomson and exclusively managed by Tomson Produções.<br>
+    © 2026 Paulo Tomson / Tomson Produções — All rights reserved.
+  </p>
+  <div class="page-shade"></div>
+`;
+stage.appendChild(endPage);
+pageEls.push(endPage);
+
+/* =========================================================
+   2) SMART MOBILE ZOOM (PINCH + DOUBLE-TAP + PAN)
+   ========================================================= */
+let zoomScale = 1;
+let zoomPanX = 0;
+let zoomPanY = 0;
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 3.5;
+
+function getCurrentPhoto() {
+  if (current >= TOTAL_PHOTOS) return null;
+  return pageEls[current].querySelector('img.photo');
+}
+
+function clampZoomPan(x, y, scale) {
+  const rect = viewport.getBoundingClientRect();
+  const maxX = Math.max(0, (rect.width * (scale - 1)) / 2);
+  const maxY = Math.max(0, (rect.height * (scale - 1)) / 2);
+  return {
+    x: Math.max(-maxX, Math.min(maxX, x)),
+    y: Math.max(-maxY, Math.min(maxY, y))
+  };
+}
+
+function applyZoom(smooth = false) {
+  const img = getCurrentPhoto();
+  const page = pageEls[current];
+  if (!img || !page) return;
+
+  if (zoomScale <= 1.02) {
+    zoomScale = 1;
+    zoomPanX = 0;
+    zoomPanY = 0;
+  } else {
+    const clamped = clampZoomPan(zoomPanX, zoomPanY, zoomScale);
+    zoomPanX = clamped.x;
+    zoomPanY = clamped.y;
+  }
+
+  img.classList.toggle('zoom-smooth', smooth);
+  img.style.transform = zoomScale === 1
+    ? ''
+    : `translate3d(${zoomPanX}px, ${zoomPanY}px, 0) scale(${zoomScale})`;
+  page.classList.toggle('is-zoomed', zoomScale > 1.02);
+}
+
+function resetZoom(smooth = false) {
+  zoomScale = 1;
+  zoomPanX = 0;
+  zoomPanY = 0;
+  pageEls.forEach(p => {
+    p.classList.remove('is-zoomed');
+    const img = p.querySelector('img.photo');
+    if (img) {
+      img.classList.toggle('zoom-smooth', smooth);
+      img.style.transform = '';
+    }
+  });
+}
+
+window.addEventListener('orientationchange', () => resetZoom(false));
+window.addEventListener('resize', () => {
+  if (zoomScale > 1) applyZoom(false);
+});
+
+/* =========================================================
+   3) 3D PAGE-TURN CONTROLLER
+   ========================================================= */
+let current = 0;
+let isAnimating = false;
+let hasInteracted = false;
+let idleTimer = null;
+
+function updateUI() {
+  btnPrev.disabled = current === 0;
+  btnNext.disabled = current === TOTAL_PAGES - 1;
+
+  if (current < TOTAL_PHOTOS) {
+    counterText.textContent = `${String(current + 1).padStart(2, '0')} / ${String(TOTAL_PHOTOS).padStart(2, '0')}`;
+    progressFill.style.width = `${((current + 1) / TOTAL_PHOTOS) * 100}%`;
+  } else {
+    counterText.textContent = 'END';
+    progressFill.style.width = '100%';
+  }
+
+  if (current + 1 < TOTAL_PHOTOS) {
+    const nextImg = pageEls[current + 1].querySelector('img.photo');
+    if (nextImg) nextImg.loading = 'eager';
+  }
+}
+
+function goToPage(target) {
+  if (isAnimating || target === current || target < 0 || target >= TOTAL_PAGES) return;
+
+  resetZoom(false);
+  hasInteracted = true;
+  clearTimeout(idleTimer);
+  isAnimating = true;
+
+  const goingNext = target > current;
+  const oldEl = pageEls[current];
+  const newEl = pageEls[target];
+
+  pageEls.forEach(p => {
+    p.classList.remove('is-current', 'is-under', 'settle', 'turning-next', 'turning-prev', 'is-peeking');
+  });
+
+  if (goingNext) {
+    newEl.classList.add('is-under');
+    oldEl.classList.add('turning-next');
+    requestAnimationFrame(() => newEl.classList.add('settle'));
+
+    setTimeout(() => {
+      oldEl.classList.remove('turning-next');
+      newEl.classList.remove('is-under', 'settle');
+      newEl.classList.add('is-current');
+      current = target;
+      isAnimating = false;
+      updateUI();
+    }, 880);
+  } else {
+    oldEl.classList.add('is-under', 'settle');
+    newEl.classList.add('turning-prev');
+
+    setTimeout(() => {
+      oldEl.classList.remove('is-under', 'settle');
+      newEl.classList.remove('turning-prev');
+      newEl.classList.add('is-current');
+      current = target;
+      isAnimating = false;
+      updateUI();
+    }, 820);
+  }
+}
+
+function nextPage() { goToPage(current + 1); }
+function prevPage() { goToPage(current - 1); }
+
+btnNext.addEventListener('click', nextPage);
+btnPrev.addEventListener('click', prevPage);
+document.getElementById('btnRestart').addEventListener('click', () => goToPage(0));
+
+/* =========================================================
+   4) SELF-EXPLANATORY PEEK ANIMATION
+   ========================================================= */
+let peekCooldown = false;
+
+function triggerPeek() {
+  if (isAnimating || peekCooldown || current >= TOTAL_PAGES - 1 || zoomScale > 1.02) return;
+  peekCooldown = true;
+
+  const curEl = pageEls[current];
+  const nextEl = pageEls[current + 1];
+
+  nextEl.classList.add('is-under', 'settle');
+  curEl.classList.remove('is-peeking');
+  void curEl.offsetWidth;
+  curEl.classList.add('is-peeking');
+
+  setTimeout(() => {
+    curEl.classList.remove('is-peeking');
+    if (!isAnimating) nextEl.classList.remove('is-under', 'settle');
+    setTimeout(() => { peekCooldown = false; }, 600);
+  }, 1580);
+}
+
+idleTimer = setTimeout(() => {
+  if (!hasInteracted && current === 0) triggerPeek();
+}, 4500);
+
+/* =========================================================
+   5) MOUSE WHEEL (PC) + KEYBOARD + TOUCH (PINCH, PAN & SWIPE)
+   ========================================================= */
+let wheelLock = false;
+viewport.addEventListener('wheel', (e) => {
+  if (Math.abs(e.deltaY) < 12 && Math.abs(e.deltaX) < 12) return;
+  e.preventDefault();
+  if (wheelLock || isAnimating) return;
+
+  wheelLock = true;
+  const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+  if (delta > 0) nextPage();
+  else prevPage();
+
+  setTimeout(() => { wheelLock = false; }, 750);
+}, { passive: false });
+
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') {
+    e.preventDefault();
+    nextPage();
+  } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+    e.preventDefault();
+    prevPage();
+  }
+});
+
+let touchStartX = 0;
+let touchStartY = 0;
+let isPinching = false;
+let wasPinching = false;
+let isPanning = false;
+let pinchStartDist = 0;
+let pinchStartScale = 1;
+let pinchStartMidX = 0;
+let pinchStartMidY = 0;
+let pinchStartPanX = 0;
+let pinchStartPanY = 0;
+let panStartX = 0;
+let panStartY = 0;
+let lastTapTime = 0;
+let lastTapX = 0;
+let lastTapY = 0;
+
+function getTouchDist(t1, t2) {
+  return Math.hypot(t2.clientX - t1.clientX, t2.clientY - t1.clientY);
+}
+
+viewport.addEventListener('touchstart', (e) => {
+  if (e.target.closest('.controls-bar, .end-actions, button, a')) return;
+  if (isAnimating) return;
+
+  if (e.touches.length === 2 && current < TOTAL_PHOTOS) {
+    isPinching = true;
+    wasPinching = true;
+    isPanning = false;
+    hasInteracted = true;
+    clearTimeout(idleTimer);
+
+    pinchStartDist = getTouchDist(e.touches[0], e.touches[1]);
+    pinchStartScale = zoomScale;
+    pinchStartMidX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+    pinchStartMidY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+    pinchStartPanX = zoomPanX;
+    pinchStartPanY = zoomPanY;
+    return;
+  }
+
+  if (e.touches.length === 1) {
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+
+    if (zoomScale > 1.02 && current < TOTAL_PHOTOS) {
+      isPanning = true;
+      panStartX = touchStartX - zoomPanX;
+      panStartY = touchStartY - zoomPanY;
+    } else {
+      isPanning = false;
+    }
+  }
+}, { passive: true });
+
+viewport.addEventListener('touchmove', (e) => {
+  if (e.target.closest('.controls-bar, .end-actions, button, a')) return;
+  if (isAnimating || current >= TOTAL_PHOTOS) return;
+
+  if (isPinching && e.touches.length === 2) {
+    e.preventDefault();
+    const dist = getTouchDist(e.touches[0], e.touches[1]);
+    const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+    const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+
+    const newScale = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, pinchStartScale * (dist / pinchStartDist)));
+    const rect = viewport.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const ratio = newScale / pinchStartScale;
+
+    zoomScale = newScale;
+    zoomPanX = (midX - cx) - ((pinchStartMidX - cx) - pinchStartPanX) * ratio;
+    zoomPanY = (midY - cy) - ((pinchStartMidY - cy) - pinchStartPanY) * ratio;
+    applyZoom(false);
+    return;
+  }
+
+  if (isPanning && e.touches.length === 1 && zoomScale > 1.02) {
+    e.preventDefault();
+    zoomPanX = e.touches[0].clientX - panStartX;
+    zoomPanY = e.touches[0].clientY - panStartY;
+    applyZoom(false);
+  }
+}, { passive: false });
+
+viewport.addEventListener('touchend', (e) => {
+  if (e.target.closest('.controls-bar, .end-actions, button, a')) return;
+
+  if (isPinching) {
+    if (e.touches.length < 2) {
+      isPinching = false;
+      if (zoomScale < 1.06) {
+        zoomScale = 1;
+        applyZoom(true);
+      }
+      if (e.touches.length === 1 && zoomScale > 1.02) {
+        isPanning = true;
+        panStartX = e.touches[0].clientX - zoomPanX;
+        panStartY = e.touches[0].clientY - zoomPanY;
+      }
+    }
+    return;
+  }
+
+  if (wasPinching) {
+    if (e.touches.length === 0) wasPinching = false;
+    isPanning = false;
+    return;
+  }
+
+  if (!e.changedTouches.length) return;
+  const endX = e.changedTouches[0].clientX;
+  const endY = e.changedTouches[0].clientY;
+  const dx = endX - touchStartX;
+  const dy = endY - touchStartY;
+  const absX = Math.abs(dx);
+  const absY = Math.abs(dy);
+
+  /* Double-tap to toggle zoom on photo pages */
+  if (absX < 12 && absY < 12 && current < TOTAL_PHOTOS) {
+    const now = performance.now();
+    if (now - lastTapTime < 300 && Math.hypot(endX - lastTapX, endY - lastTapY) < 42) {
+      lastTapTime = 0;
+      if (zoomScale > 1.05) {
+        zoomScale = 1;
+        zoomPanX = 0;
+        zoomPanY = 0;
+      } else {
+        const rect = viewport.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        zoomScale = 2.2;
+        zoomPanX = -(endX - cx) * (zoomScale - 1);
+        zoomPanY = -(endY - cy) * (zoomScale - 1);
+      }
+      applyZoom(true);
+      isPanning = false;
+      return;
+    }
+    lastTapTime = now;
+    lastTapX = endX;
+    lastTapY = endY;
+  }
+
+  isPanning = false;
+
+  /* Pause page-turn swipe while photo is zoomed in */
+  if (zoomScale > 1.05) return;
+
+  if (absX > 42 && absX > absY * 1.15) {
+    if (dx < 0) nextPage();
+    else prevPage();
+  } else if (absY > 45 && absY > absX * 1.25 && dy < 0) {
+    triggerPeek();
+  }
+}, { passive: true });
+
+updateUI();
+
+/* =========================================================
+   6) LEAF CURSOR + PARTICLES (DESKTOP ONLY)
+   ========================================================= */
+if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  const cursorEl = document.getElementById('leafCursor');
+  let mx = innerWidth / 2, my = innerHeight / 2, cx2 = mx, cy2 = my, px = mx, py = my;
+  let angle = -6, targetAngle = -6, lastSpawn = 0;
+
+  window.addEventListener('mousemove', (e) => {
+    mx = e.clientX;
+    my = e.clientY;
+    const now = performance.now();
+    if (now - lastSpawn > 32) {
+      lastSpawn = now;
+      spawnDust(mx, my);
+    }
+  });
+
+  function spawnDust(x, y) {
+    const d = document.createElement('div');
+    d.className = 'dust';
+    const size = 2 + Math.random() * 3;
+    d.style.width = size + 'px';
+    d.style.height = size + 'px';
+    d.style.left = (x + (Math.random() - 0.5) * 10) + 'px';
+    d.style.top = (y + (Math.random() - 0.5) * 10) + 'px';
+    d.style.opacity = '0.85';
+    document.body.appendChild(d);
+    const dx = (Math.random() - 0.5) * 22;
+    const dy = 14 + Math.random() * 22;
+    const t0 = performance.now();
+    const dur = 700 + Math.random() * 300;
+    function step(t) {
+      const p = Math.min(1, (t - t0) / dur);
+      d.style.transform = `translate(${dx * p}px, ${dy * p}px)`;
+      d.style.opacity = String(0.85 * (1 - p));
+      if (p < 1) requestAnimationFrame(step);
+      else d.remove();
+    }
+    requestAnimationFrame(step);
+  }
+
+  function tick() {
+    cx2 += (mx - cx2) * 0.22;
+    cy2 += (my - cy2) * 0.22;
+    const dx = cx2 - px, dy = cy2 - py;
+    px = cx2; py = cy2;
+    const speed = Math.sqrt(dx * dx + dy * dy);
+    if (speed > 0.15) {
+      const desiredTipAngle = Math.atan2(-dy, -dx) * 180 / Math.PI;
+      let newTarget = desiredTipAngle + 90;
+      let delta = ((newTarget - targetAngle + 180) % 360 + 360) % 360 - 180;
+      targetAngle += delta;
+    }
+    let deltaA = ((targetAngle - angle + 180) % 360 + 360) % 360 - 180;
+    angle += deltaA * 0.16;
+
+    cursorEl.style.left = cx2 + 'px';
+    cursorEl.style.top = cy2 + 'px';
+    cursorEl.style.transform = `translate(-51%,-99%) rotate(${angle}deg)`;
+    requestAnimationFrame(tick);
+  }
+  tick();
+}
+</script>
+</body>
+</html>
