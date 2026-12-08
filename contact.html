@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Contact &amp; Bookings — Lyara Merim | Tomson Produções</title>
+<meta name="description" content="Official commercial contact, press inquiries, brand partnerships, and bookings for Brazilian virtual model Lyara Merim, represented exclusively by Tomson Produções.">
+
+<!-- Open Graph / Social Sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact &amp; Bookings — Lyara Merim | Tomson Produções">
+<meta property="og:description" content="Get in touch with Tomson Produções for campaigns, brand partnerships, music projects, and press inquiries regarding Lyara Merim.">
+<meta property="og:url" content="https://lyaramerim.art.br/contact.html">
+<meta property="og:image" content="https://lyaramerim.art.br/assets/contact/lyara-merim-contact-tomson-producoes.webp">
+
+<!-- Structured Data Schema.org (JSON-LD) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact & Bookings — Lyara Merim",
+  "url": "https://lyaramerim.art.br/contact.html",
+  "description": "Official commercial contact and press booking page for Lyara Merim, managed exclusively by Tomson Produções.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Tomson Produções",
+    "url": "https://lyaramerim.art.br",
+    "email": "tomson.producoes@gmail.com",
+    "telephone": "+55-21-97698-2054",
+    "founder": {
+      "@type": "Person",
+      "name": "Paulo Tomson"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Bookings, Press & Brand Partnerships",
+      "email": "tomson.producoes@gmail.com",
+      "telephone": "+55-21-97698-2054",
+      "availableLanguage": ["English", "Portuguese"]
+    }
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Oswald:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --terracota:#C86B3C;
+    --oliva:#556B2F;
+    --oliva-dark:#3B4A20;
+    --bege:#E6D8C3;
+    --champagne:#F4ECE6;
+    --white:#ffffff;
+    --bg-dark:#12100d;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:var(--bg-dark);
+    font-family:'Outfit',sans-serif;
+    color:var(--white);
+    overscroll-behavior:none;
+  }
+
+  @media (hover:hover) and (pointer:fine){
+    html,body,a,button{cursor:none !important;}
+  }
+
+  /* ============ FIXED EDITORIAL HEADER ============ */
+  .ctop{
+    position:fixed;
+    top:0; left:0; right:0;
+    height:62px;
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    align-items:center;
+    padding:0 24px;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(200,107,60,.16);
+    z-index:100;
+  }
+  .ctop-link{
+    font-family:'Oswald',sans-serif;
+    font-weight:500;
+    font-size:clamp(11px,1.2vw,14px);
+    letter-spacing:2.5px;
+    color:var(--terracota);
+    text-decoration:none;
+    text-transform:uppercase;
+    white-space:nowrap;
+    transition:opacity .2s ease;
+  }
+  .ctop-link:hover{opacity:.65;}
+  .ctop-left{justify-self:start;}
+  .ctop-right{justify-self:end;}
+
+  .ctop-center{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+  }
+  .ctop-center img{width:24px;height:auto;flex-shrink:0;margin-top:3px;}
+  .ctop-center img.flip{transform:scaleX(-1);}
+  .ctop-center h1{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:clamp(16px,2.4vw,26px);
+    letter-spacing:6px;
+    color:var(--terracota);
+    text-transform:uppercase;
+    white-space:nowrap;
+  }
+
+  /* ============ FIXED BACKGROUND LAYER ============ */
+  .bg-photo{
+    position:fixed;
+    top:62px;
+    left:0;
+    width:100%;
+    height:calc(100% - 62px);
+    object-fit:cover;
+    object-position:72% 24%;
+    z-index:1;
+    user-select:none;
+    -webkit-user-drag:none;
+    pointer-events:none;
+  }
+
+  .bg-overlay{
+    position:fixed;
+    top:62px;
+    left:0;
+    width:100%;
+    height:calc(100% - 62px);
+    z-index:2;
+    background:
+      linear-gradient(90deg, rgba(16,13,10,.86) 0%, rgba(16,13,10,.64) 44%, rgba(16,13,10,.18) 74%, rgba(16,13,10,.10) 100%),
+      linear-gradient(0deg, rgba(16,13,10,.45) 0%, rgba(16,13,10,0) 26%);
+    pointer-events:none;
+  }
+
+  /* ============ FOREGROUND CONTENT STAGE ============ */
+  .contact-stage{
+    position:fixed;
+    top:62px;
+    left:0; right:0; bottom:0;
+    z-index:10;
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    padding:28px clamp(24px, 5vw, 72px);
+    overflow:hidden;
+  }
+
+  /* ============ GLASS CONTACT CARD ============ */
+  .contact-card{
+    position:relative;
+    z-index:12;
+    width:100%;
+    max-width:560px;
+    padding:clamp(24px, 3.4vh, 38px) clamp(24px, 3vw, 40px);
+    border-radius:20px;
+    background:rgba(20, 16, 13, .54);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border:1px solid rgba(230, 216, 195, .26);
+    box-shadow:0 26px 65px rgba(0,0,0,.48);
+    will-change:transform;
+  }
+
+  /* ============ SWIPE-UP NUDGE ANIMATION (MOBILE) ============ */
+  .swipe-cue{
+    display:none;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    margin:-4px auto 12px;
+    padding:5px 12px;
+    width:fit-content;
+    border-radius:999px;
+    background:rgba(200,107,60,.22);
+    border:1px solid rgba(230,216,195,.34);
+    color:var(--bege);
+    font-family:'Oswald',sans-serif;
+    font-size:10.5px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    opacity:0;
+    transform:translateY(4px);
+    transition:opacity .35s ease, transform .35s ease;
+    pointer-events:none;
+  }
+  .swipe-cue svg{
+    width:13px;
+    height:13px;
+    color:var(--terracota);
+    animation:chevronBounce 1.1s ease-in-out infinite;
+  }
+  @keyframes chevronBounce{
+    0%,100%{transform:translateY(2px);}
+    50%{transform:translateY(-3px);}
+  }
+  .contact-card.is-nudging{
+    animation:cardNudgeUp 1.55s cubic-bezier(.45,.05,.35,1);
+  }
+  .contact-card.is-nudging .swipe-cue{
+    opacity:1;
+    transform:translateY(0);
+  }
+  @keyframes cardNudgeUp{
+    0%{transform:translateY(0);}
+    32%{transform:translateY(-38px);}
+    55%{transform:translateY(-28px);}
+    100%{transform:translateY(0);}
+  }
+
+  .agency-brand{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin-bottom:18px;
+    padding-bottom:16px;
+    border-bottom:1px solid rgba(230,216,195,.18);
+  }
+  .agency-logo{
+    height:62px;
+    max-width:260px;
+    width:auto;
+    display:block;
+    object-fit:contain;
+  }
+  .agency-fallback{
+    display:none;
+    font-family:'Oswald',sans-serif;
+    font-weight:500;
+    font-size:20px;
+    letter-spacing:3px;
+    color:var(--white);
+    text-transform:uppercase;
+  }
+  .agency-badge{
+    margin-left:auto;
+    font-family:'Oswald',sans-serif;
+    font-size:10.5px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--bege);
+    padding:5px 11px;
+    border-radius:999px;
+    border:1px solid rgba(230,216,195,.28);
+    background:rgba(255,255,255,.06);
+    white-space:nowrap;
+  }
+
+  .card-kicker{
+    font-family:'Oswald',sans-serif;
+    font-weight:400;
+    font-size:11.5px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    color:var(--terracota);
+    margin-bottom:6px;
+    display:block;
+  }
+  .card-title{
+    font-family:'Cormorant Garamond',serif;
+    font-weight:500;
+    font-size:clamp(30px, 3.3vw, 44px);
+    line-height:1.08;
+    color:var(--bege);
+    margin-bottom:10px;
+    text-shadow:0 2px 10px rgba(0,0,0,.45);
+  }
+  .card-sub{
+    font-size:13.8px;
+    line-height:1.6;
+    font-weight:300;
+    color:rgba(244,236,230,.92);
+    margin-bottom:20px;
+    text-shadow:0 1px 6px rgba(0,0,0,.45);
+  }
+
+  /* Direct Contact Channels */
+  .channel-list{
+    display:grid;
+    gap:12px;
+    margin-bottom:20px;
+  }
+  .channel-box{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:13px 16px;
+    border-radius:14px;
+    background:rgba(16,13,10,.46);
+    border:1px solid rgba(230,216,195,.24);
+    transition:border-color .25s ease, background .25s ease;
+  }
+  .channel-box:hover{
+    border-color:rgba(200,107,60,.68);
+    background:rgba(16,13,10,.62);
+  }
+  .channel-info{
+    min-width:0;
+  }
+  .channel-label{
+    display:block;
+    font-family:'Oswald',sans-serif;
+    font-size:10.5px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--bege);
+    opacity:.82;
+    margin-bottom:3px;
+  }
+  .channel-value{
+    display:block;
+    font-size:15px;
+    font-weight:500;
+    color:var(--white);
+    text-decoration:none;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .channel-actions{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-shrink:0;
+  }
+  .ch-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:8px 14px;
+    border-radius:999px;
+    font-family:'Oswald',sans-serif;
+    font-size:11px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    text-decoration:none;
+    border:1px solid transparent;
+    transition:transform .2s ease, background .2s ease;
+  }
+  .ch-btn:hover{transform:translateY(-1px);}
+  .ch-btn.terra{
+    background:var(--terracota);
+    color:var(--white);
+  }
+  .ch-btn.terra:hover{background:#b45c30;}
+  .ch-btn.olive{
+    background:var(--oliva);
+    color:var(--white);
+  }
+  .ch-btn.olive:hover{background:var(--oliva-dark);}
+  .ch-btn.copy{
+    background:rgba(255,255,255,.12);
+    color:var(--bege);
+    border-color:rgba(230,216,195,.32);
+  }
+  .ch-btn.copy:hover{background:rgba(255,255,255,.22);}
+
+  /* Official Social Links */
+  .social-strip{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    padding-top:14px;
+    border-top:1px solid rgba(230,216,195,.18);
+  }
+  .social-title{
+    font-family:'Oswald',sans-serif;
+    font-size:11px;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    color:var(--bege);
+    opacity:.82;
+  }
+  .social-icons{
+    display:flex;
+    align-items:center;
+    gap:9px;
+  }
+  .social-icons a{
+    width:32px;
+    height:32px;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .social-icons a:hover{
+    transform:translateY(-2px) scale(1.06);
+    box-shadow:0 4px 12px rgba(0,0,0,.35);
+  }
+  .social-icons img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    display:block;
+  }
+
+  .card-footnote{
+    margin-top:14px;
+    font-size:11px;
+    color:rgba(230,216,195,.72);
+    line-height:1.5;
+  }
+
+  /* ============ LEAF CURSOR + PARTICLES (DESKTOP ONLY) ============ */
+  #leafCursor{
+    position:fixed;
+    left:0; top:0;
+    width:34px;
+    pointer-events:none;
+    z-index:2147483647;
+    transform-origin:51% 99%;
+    display:none;
+    isolation:isolate;
+  }
+  @media (hover:hover) and (pointer:fine){
+    #leafCursor{display:block;}
+  }
+  #leafCursor img{
+    width:100%;
+    height:auto;
+    display:block;
+    filter:drop-shadow(0 4px 8px rgba(0,0,0,.35));
+  }
+  .dust{
+    position:fixed;
+    border-radius:50%;
+    background:#7a9444;
+    box-shadow:0 0 4px rgba(59,74,32,.7);
+    pointer-events:none;
+    z-index:2147483646;
+  }
+
+  /* ============ MOBILE PORTRAIT (FULL FACE VISIBLE ON TOP + TRANSLUCENT CARD BELOW) ============ */
+  @media (max-width:760px) and (orientation:portrait){
+    .ctop{height:54px; padding:0 12px;}
+    .ctop-center{gap:8px;}
+    .ctop-center img{width:18px;}
+    .ctop-center h1{font-size:14px; letter-spacing:3px;}
+    .ctop-link{font-size:11px; letter-spacing:1.5px;}
+
+    .bg-photo{
+      top:54px;
+      height:calc(100% - 54px);
+      object-position:78% 12%;
+    }
+    .bg-overlay{
+      top:54px;
+      height:calc(100% - 54px);
+      background:linear-gradient(180deg, rgba(16,13,10,.03) 0%, rgba(16,13,10,.08) 46%, rgba(16,13,10,.56) 62%, rgba(16,13,10,.80) 100%);
+    }
+
+    .contact-stage{
+      top:54px;
+      display:block;
+      padding:47vh 14px 32px;
+      overflow-y:auto;
+      -webkit-overflow-scrolling:touch;
+    }
+
+    .swipe-cue{display:flex;}
+
+    .contact-card{
+      max-width:none;
+      padding:16px 16px 18px;
+      border-radius:20px;
+      background:rgba(18, 15, 12, .52);
+      backdrop-filter:blur(12px);
+      -webkit-backdrop-filter:blur(12px);
+      border:1px solid rgba(230, 216, 195, .30);
+    }
+    .agency-logo{height:42px; max-width:185px;}
+    .agency-badge{display:none;}
+    .card-title{font-size:27px;}
+    .card-sub{font-size:13px; margin-bottom:15px;}
+    .channel-box{
+      flex-direction:column;
+      align-items:flex-start;
+      background:rgba(14, 11, 9, .45);
+    }
+    .channel-actions{width:100%;}
+    .ch-btn{flex:1;}
+  }
+
+  /* ============ MOBILE LANDSCAPE (FIXED LYARA ON RIGHT + SCROLLABLE CARD ON LEFT) ============ */
+  @media (orientation:landscape) and (max-height:520px){
+    .ctop{height:44px; padding:0 16px;}
+    .ctop-center img{width:18px;}
+    .ctop-center h1{font-size:15px; letter-spacing:4px;}
+    .ctop-link{font-size:11px; letter-spacing:2px;}
+
+    .bg-photo{
+      top:44px;
+      height:calc(100% - 44px);
+      object-fit:cover;
+      object-position:86% 18%;
+    }
+    .bg-overlay{
+      top:44px;
+      height:calc(100% - 44px);
+      background:linear-gradient(90deg, rgba(16,13,10,.74) 0%, rgba(16,13,10,.46) 52%, rgba(16,13,10,.06) 72%, rgba(16,13,10,.04) 100%);
+    }
+
+    .contact-stage{
+      top:44px;
+      display:block;
+      padding:12px 16px 28px;
+      overflow-y:auto;
+      -webkit-overflow-scrolling:touch;
+    }
+
+    .swipe-cue{display:flex;}
+
+    .contact-card{
+      width:54%;
+      max-width:440px;
+      padding:12px 16px 16px;
+      border-radius:14px;
+      background:rgba(18, 15, 12, .52);
+      backdrop-filter:blur(12px);
+      -webkit-backdrop-filter:blur(12px);
+      border:1px solid rgba(230, 216, 195, .25);
+    }
+
+    .agency-brand{
+      margin-bottom:10px;
+      padding-bottom:10px;
+    }
+    .agency-logo{height:34px; max-width:155px;}
+    .agency-badge{font-size:9px; padding:3px 8px; letter-spacing:1.8px;}
+    .card-kicker{font-size:10px; letter-spacing:3px; margin-bottom:4px;}
+    .card-title{font-size:24px; margin-bottom:6px;}
+    .card-sub{font-size:12px; line-height:1.45; margin-bottom:12px;}
+    .channel-list{gap:8px; margin-bottom:12px;}
+    .channel-box{
+      flex-direction:column;
+      align-items:flex-start;
+      padding:10px 12px;
+      gap:8px;
+      background:rgba(14, 11, 9, .44);
+    }
+    .channel-value{font-size:13.5px;}
+    .channel-actions{width:100%;}
+    .ch-btn{flex:1; padding:6px 10px; font-size:10px;}
+    .social-strip{padding-top:10px; gap:8px;}
+    .social-icons a{width:26px; height:26px;}
+    .card-footnote{margin-top:10px; font-size:10px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="ctop">
+  <a class="ctop-link ctop-left" href="index.html">← Home</a>
+  <div class="ctop-center">
+    <img src="assets/portfolio/lyara-folha-terracota.png" alt="">
+    <h1>Contact</h1>
+    <img class="flip" src="assets/portfolio/lyara-folha-terracota.png" alt="">
+  </div>
+  <a class="ctop-link ctop-right" href="about.html">About →</a>
+</header>
+
+<!-- Fixed Background Image -->
+<img
+  class="bg-photo"
+  id="bgPhoto"
+  src="assets/contact/lyara-merim-contact-tomson-producoes.webp"
+  alt="Lyara Merim official commercial booking background, represented exclusively by Tomson Produções">
+<div class="bg-overlay"></div>
+
+<main class="contact-stage" id="contactStage" aria-label="Official Contact Tomson Produções">
+
+  <!-- Glassmorphic Commercial Card -->
+  <section class="contact-card" id="contactCard">
+    <div class="swipe-cue" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+      <span>Swipe up for contacts</span>
+    </div>
+
+    <div class="agency-brand">
+      <img
+        class="agency-logo"
+        src="assets/logos/logo-tomson-producoes.png"
+        alt="Tomson Produções"
+        onerror="this.style.display='none'; document.getElementById('agencyFallback').style.display='block';">
+      <span class="agency-fallback" id="agencyFallback">TOMSON PRODUÇÕES</span>
+      <span class="agency-badge">Exclusive Management</span>
+    </div>
+
+    <span class="card-kicker">Press · Campaigns · Bookings</span>
+    <h2 class="card-title">Work With Lyara Merim</h2>
+    <p class="card-sub">
+      For advertising campaigns, influencer partnerships, audiovisual productions, music collaborations, image licensing, and press inquiries, contact <strong>Tomson Produções</strong> directly.
+    </p>
+
+    <div class="channel-list">
+      <!-- Commercial Email -->
+      <div class="channel-box">
+        <div class="channel-info">
+          <span class="channel-label">Commercial &amp; Press Email</span>
+          <a class="channel-value" href="mailto:tomson.producoes@gmail.com?subject=Commercial%20Inquiry%20%E2%80%94%20Lyara%20Merim">tomson.producoes@gmail.com</a>
+        </div>
+        <div class="channel-actions">
+          <button class="ch-btn copy" id="copyEmailBtn" type="button">Copy</button>
+          <a class="ch-btn terra" href="mailto:tomson.producoes@gmail.com?subject=Commercial%20Inquiry%20%E2%80%94%20Lyara%20Merim">Send Email</a>
+        </div>
+      </div>
+
+      <!-- Professional WhatsApp -->
+      <div class="channel-box">
+        <div class="channel-info">
+          <span class="channel-label">Direct WhatsApp · Rio de Janeiro, Brazil</span>
+          <a class="channel-value" href="https://wa.me/5521976982054?text=Hello%20Tomson%20Produ%C3%A7%C3%B5es!%20I%20would%20like%20to%20inquire%20about%20Lyara%20Merim." target="_blank" rel="noopener">+55 (21) 97698-2054</a>
+        </div>
+        <div class="channel-actions">
+          <a class="ch-btn olive" href="https://wa.me/5521976982054?text=Hello%20Tomson%20Produ%C3%A7%C3%B5es!%20I%20would%20like%20to%20inquire%20about%20Lyara%20Merim." target="_blank" rel="noopener">WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Official Social Channels -->
+    <div class="social-strip">
+      <span class="social-title">Official Channels</span>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/lyara.gram" target="_blank" rel="noopener" aria-label="Facebook"><img src="assets/icons/icone-facebook-lyara-merim.png" alt="Official Facebook of Lyara Merim"></a>
+        <a href="https://www.instagram.com/lyara.gram/" target="_blank" rel="noopener" aria-label="Instagram"><img src="assets/icons/icone-instagram-lyara-merim.png" alt="Official Instagram of Lyara Merim"></a>
+        <a href="https://br.pinterest.com/lyaramerim/" target="_blank" rel="noopener" aria-label="Pinterest"><img src="assets/icons/icone-pinterest-lyara-merim.png" alt="Official Pinterest of Lyara Merim"></a>
+        <a href="https://www.youtube.com/@lyara_merim" target="_blank" rel="noopener" aria-label="YouTube"><img src="assets/icons/icone-youtube-lyara-merim.png" alt="Official YouTube of Lyara Merim"></a>
+        <a href="https://www.tiktok.com/@lyara.gram_tiktok" target="_blank" rel="noopener" aria-label="TikTok"><img src="assets/icons/icone-tiktok-lyara-merim.png" alt="Official TikTok of Lyara Merim"></a>
+      </div>
+    </div>
+
+    <p class="card-footnote">
+      Created by Paulo Tomson · Produced and managed exclusively by Tomson Produções.
+    </p>
+  </section>
+
+</main>
+
+<div id="leafCursor"><img src="assets/icons/lyara-cursor-folha-oliva.png" alt=""></div>
+
+<script>
+/* =========================================================
+   1) COPY EMAIL BUTTON
+   ========================================================= */
+const copyBtn = document.getElementById('copyEmailBtn');
+if (copyBtn) {
+  copyBtn.addEventListener('click', () => {
+    navigator.clipboard.writeText('tomson.producoes@gmail.com').then(() => {
+      const original = copyBtn.textContent;
+      copyBtn.textContent = 'Copied!';
+      setTimeout(() => { copyBtn.textContent = original; }, 1800);
+    });
+  });
+}
+
+/* =========================================================
+   2) IDLE SWIPE-UP NUDGE ANIMATION (MOBILE)
+   ========================================================= */
+const contactStage = document.getElementById('contactStage');
+const contactCard = document.getElementById('contactCard');
+let nudgeTimer = null;
+let nudgeCount = 0;
+
+function isMobileScrollLayout() {
+  return window.innerWidth <= 760 || (window.innerHeight <= 520 && window.innerWidth > window.innerHeight);
+}
+
+function triggerCardNudge() {
+  if (!isMobileScrollLayout()) return;
+  if (contactStage.scrollTop > 30) return;
+
+  contactCard.classList.remove('is-nudging');
+  void contactCard.offsetWidth;
+  contactCard.classList.add('is-nudging');
+  nudgeCount++;
+
+  setTimeout(() => {
+    contactCard.classList.remove('is-nudging');
+  }, 1600);
+
+  if (nudgeCount < 3) {
+    nudgeTimer = setTimeout(triggerCardNudge, 5500);
+  }
+}
+
+function cancelNudge() {
+  clearTimeout(nudgeTimer);
+  contactCard.classList.remove('is-nudging');
+}
+
+nudgeTimer = setTimeout(triggerCardNudge, 3600);
+contactStage.addEventListener('scroll', () => {
+  if (contactStage.scrollTop > 12) cancelNudge();
+}, { passive: true });
+contactStage.addEventListener('touchstart', cancelNudge, { passive: true });
+
+/* =========================================================
+   3) LEAF CURSOR + DUST PARTICLES (DESKTOP ONLY)
+   ========================================================= */
+if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  const cursorEl = document.getElementById('leafCursor');
+  let mx = innerWidth / 2, my = innerHeight / 2, cx2 = mx, cy2 = my, px = mx, py = my;
+  let angle = -6, targetAngle = -6, lastSpawn = 0;
+
+  function onPointerMove(e) {
+    mx = e.clientX;
+    my = e.clientY;
+    const now = performance.now();
+    if (now - lastSpawn > 28) {
+      lastSpawn = now;
+      spawnDust(mx, my);
+    }
+  }
+
+  window.addEventListener('mousemove', onPointerMove, { passive: true });
+  window.addEventListener('pointermove', onPointerMove, { passive: true });
+
+  function spawnDust(x, y) {
+    const d = document.createElement('div');
+    d.className = 'dust';
+    const size = 2.5 + Math.random() * 3.5;
+    d.style.width = size + 'px';
+    d.style.height = size + 'px';
+    d.style.left = (x + (Math.random() - 0.5) * 10) + 'px';
+    d.style.top = (y + (Math.random() - 0.5) * 10) + 'px';
+    d.style.opacity = '0.9';
+    document.body.appendChild(d);
+    const dx = (Math.random() - 0.5) * 22;
+    const dy = 14 + Math.random() * 22;
+    const t0 = performance.now();
+    const dur = 700 + Math.random() * 300;
+    function step(t) {
+      const p = Math.min(1, (t - t0) / dur);
+      d.style.transform = `translate(${dx * p}px, ${dy * p}px)`;
+      d.style.opacity = String(0.9 * (1 - p));
+      if (p < 1) requestAnimationFrame(step);
+      else d.remove();
+    }
+    requestAnimationFrame(step);
+  }
+
+  function tick() {
+    cx2 += (mx - cx2) * 0.22;
+    cy2 += (my - cy2) * 0.22;
+    const dx = cx2 - px, dy = cy2 - py;
+    px = cx2; py = cy2;
+    const speed = Math.sqrt(dx * dx + dy * dy);
+    if (speed > 0.15) {
+      const desiredTipAngle = Math.atan2(-dy, -dx) * 180 / Math.PI;
+      let newTarget = desiredTipAngle + 90;
+      let delta = ((newTarget - targetAngle + 180) % 360 + 360) % 360 - 180;
+      targetAngle += delta;
+    }
+    let deltaA = ((targetAngle - angle + 180) % 360 + 360) % 360 - 180;
+    angle += deltaA * 0.16;
+
+    cursorEl.style.left = cx2 + 'px';
+    cursorEl.style.top = cy2 + 'px';
+    cursorEl.style.transform = `translate(-51%,-99%) rotate(${angle}deg)`;
+    requestAnimationFrame(tick);
+  }
+  tick();
+}
+</script>
+</body>
+</html>
